@@ -1,0 +1,5 @@
+name: TerrainTest
+version: 0.1
+main: dev.terrain.TerrainPlugin
+api-version: '1.21.11'
+description: Test terrain generator with blended biomes
